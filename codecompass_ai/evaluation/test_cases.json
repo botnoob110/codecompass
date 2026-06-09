@@ -1,0 +1,29 @@
+[
+  {
+    "name": "fastapi_sample",
+    "repo": "tests/fixtures/fastapi_sample",
+    "expected_files": ["main.py", "config.py", "database.py", "auth.py", "routers/users.py"],
+    "expected_endpoints": [
+      {"method": "GET", "path": "/health", "handler": "health_check"},
+      {"method": "GET", "path": "/users", "handler": "users"}
+    ],
+    "expected_questions": ["Where is authentication implemented?", "Where are routes defined?"]
+  },
+  {
+    "name": "flask_sample",
+    "repo": "tests/fixtures/flask_sample",
+    "expected_files": ["app.py", "database.py"],
+    "expected_endpoints": [
+      {"method": "GET", "path": "/items", "handler": "items"},
+      {"method": "POST", "path": "/items", "handler": "items"}
+    ],
+    "expected_questions": ["Where are routes defined?", "Where does database connection happen?"]
+  },
+  {
+    "name": "plain_sample",
+    "repo": "tests/fixtures/plain_sample",
+    "expected_files": ["main.py", "helper.py"],
+    "expected_endpoints": [],
+    "expected_questions": ["What file should I read first?"]
+  }
+]

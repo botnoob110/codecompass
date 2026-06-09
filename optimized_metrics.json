@@ -1,0 +1,8 @@
+{
+  "important_file_accuracy": 1.0,
+  "api_detection_accuracy": 1.0,
+  "hallucination_rate": 0.0,
+  "beginner_helpfulness_score": 5.0,
+  "architecture_completeness_score": 4.333333333333333,
+  "repositories_evaluated": 3
+}
